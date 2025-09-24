@@ -47,8 +47,8 @@ console.log(miNumeroDecimal);
 
     /* strings */
 
-let miNombre = "Fernanda";
-let miApellido = "González";
+let miNombre = "Enrique";
+let miApellido = "Benitez";
 
 console.log(miNombre);
 console.log(miApellido);
@@ -103,11 +103,11 @@ console.log(meQuiere);
 
     /* Array */
 
-let misSeries = ["my score girl","demon slayer","Un amor tan hermoso","boys over flowers"];
-let misNumeros = [16,4,2005,15,20];
-let tutifruti = ["Mini Fer",16,true];
+let misSeries = ["nagical doremi","demon slayer","The rookie","dr stone"];
+let misNumeros = [23,117,777,12,15];
+let tutifruti = ["Quix",16,true];
 
-console.log( misSeries[2] ); // un amor tan hermoso
+console.log( misSeries[2] ); // magical doremi
 console.log(misNumeros[4]); // 15
 console.log(tutifruti[0]); // Mini Fer
 
@@ -116,9 +116,9 @@ console.log(tutifruti[0]); // Mini Fer
     /* objet */
 
 let perro = {
-    nombre: "Coffe",
+    nombre: "enana",
     edad: 8,
-    color: "blanco",
+    color: "cafesito",
     ladra: true,
     muerde: false,
 }
@@ -133,7 +133,7 @@ console.log(perro.muerde);
 
 function saludar() {
     // código a ejecutar
-    console.log("Hola mamá, estoy aprendiendo JS! 😃");
+    console.log("Hola mamá y a todos mis amigos, estoy aprendiendo JS! ");
 };
 
 // llamamos a la función

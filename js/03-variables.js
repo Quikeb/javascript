@@ -17,15 +17,15 @@ const:tambien introducida en ES6, tiene un enlace de bloque y no puede ser ni re
 
 /* declaración de var */
 
-var nombre = "Fer";
-console.log(nombre); //Fer
+var nombre = "kike";
+console.log(nombre); //kike
 
-nombre = "María"; // Actualización
+nombre = "Enrique"; // Actualización
 
 
 /* Declaracion con let */
 
-let edad = 20;
+let edad = 25;
 console.log(edad);
 
 edad = 15 // Actualización
